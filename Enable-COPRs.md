@@ -2,8 +2,12 @@ Due to Fedora Remix is a Remix the dnf copr enable messes up with the distributi
 
 Instead of running like this:
 
-`sudo dnf copr enable repo`
+`sudo dnf copr enable copr_username/copr_projectname`
 
 Type this:
 
-`sudo "source /etc/os-release && dnf copr enable repo ${ID}-${VERSION_ID}-$(uname -m)"`
+`(source /etc/os-release && sudo dnf copr enable copr_username/copr_projectname ${ID}-${VERSION_ID}-$(uname -m))`
+
+For example:
+
+`(source /etc/os-release && sudo dnf copr enable wslutilities/wslu ${ID}-${VERSION_ID}-$(uname -m))`
