@@ -9,12 +9,12 @@ sudo dnf copr enable copr_username/copr_projectname
 Type this:
 
 ```bash
-(source /etc/os-release && sudo dnf copr enable copr_username/copr_projectname ${ID}-${VERSION_ID}-$(uname -m))
+(source /etc/os-release && sudo dnf copr enable copr_username/copr_projectname ${ID_LIKE}-${VERSION_ID}-$(uname -m))
 ```
 
 For example:
 
 ```bash
-(source /etc/os-release && sudo dnf copr enable wslutilities/wslu ${ID}-${VERSION_ID}-$(uname -m))
+(source /etc/os-release && sudo dnf copr enable wslutilities/wslu ${ID_LIKE}-${VERSION_ID}-$(uname -m))
 ```
 
