@@ -1,12 +1,14 @@
 Sometimes we need a full Linux Terminal, in this how-to we explain how to install one of them. **Terminator**
 
-1. Install any X-Server like VcXSrv or X410.
-2. Install terminator
+* Install any X-Server like VcXSrv or X410.
+* Install terminator
 
 ```bash
 sudo dnf install dbus-x11 terminator
 ```
-3. Create a shorcut in your Windows desktop
+
+* Create a shorcut in your Windows desktop
+
 ```bash
 wslusc --gui --icon /usr/share/pixmaps/terminator.png  --name Terminator /usr/bin/terminator
 ```
