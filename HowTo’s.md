@@ -6,4 +6,4 @@ We'll be posting such information here for your convenience and will be filled m
 ## Maintenance
 * [Enable COPRs](Enable-COPRs)
 ## Graphical applications
-* [Terminator](Terminator)
+* [Terminator](Install-Terminator)
